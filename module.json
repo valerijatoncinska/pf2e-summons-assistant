@@ -1,5 +1,5 @@
 {
-	"id": "pf2e-summons-assistant-tonval-ru",
+	"id": "pf2e-summons-assistant",
 	"title": "PF2e Summons Assistant TONVAL changes",
 	"description": "A module that supports summoning in PF2e out of the box, using Foundry Summons",
 	"version": "#{VERSION}#",
