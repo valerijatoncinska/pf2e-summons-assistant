@@ -399,21 +399,8 @@ async function summonPicker({
 }) {
 	return await foundrySummons.SummonMenu.start({
         packs: [
-          'vals-summons-for-pf2e.animal-summons',
-          'vals-summons-for-pf2e.celestial-summons',
-          'vals-summons-for-pf2e.construct-summons',
-          'vals-summons-for-pf2e.dragon-summons',
-          'vals-summons-for-pf2e.elemental-summons',
-          'vals-summons-for-pf2e.entity-summons',
-          'vals-summons-for-pf2e.fey-summons',
-          'vals-summons-for-pf2e.fiend-summons',
-          'vals-summons-for-pf2e.giant-summons',
-          'vals-summons-for-pf2e.lesser-servitor-summons',
-          'vals-summons-for-pf2e.monitor-summons',
-          'vals-summons-for-pf2e.plant-or-fungus-summons',
-          'vals-summons-for-pf2e.robot-summons',
-          'vals-summons-for-pf2e.undead-summons',
-          'pf2e-summons-assistant-tonval-ru.pf2e-summons-assistant-actors'
+          'tonvals-summons-compendium.summons-pf2e',
+          'tonvals-summons-compendium.summons-sf2e'
         ],
 		noSummon: true,
 		filter: (candidateActor) => {
